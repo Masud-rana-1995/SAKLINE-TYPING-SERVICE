@@ -9,11 +9,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --primary: #003366;
-            --secondary: #0088cc;
+            --primary: #0f172a;
+            --secondary: #0284c7;
             --accent: #25D366;
-            --light: #f4f7fa;
-            --dark: #1e293b;
+            --light: #f8fafc;
+            --dark: #0f172a;
         }
         * {
             margin: 0;
@@ -28,8 +28,9 @@
         }
         /* Header */
         header {
-            background: white;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -45,14 +46,14 @@
         .logo-text {
             font-size: 1.6rem;
             font-weight: 700;
-            color: var(--primary);
+            color: #ffffff;
             text-decoration: none;
             display: flex;
             align-items: center;
             gap: 10px;
         }
         .logo-text span {
-            color: var(--secondary);
+            color: #38bdf8;
         }
         .nav-links {
             display: flex;
@@ -61,45 +62,51 @@
         }
         .nav-links a {
             text-decoration: none;
-            color: var(--dark);
-            font-weight: 600;
+            color: #f1f5f9;
+            font-weight: 500;
             transition: color 0.3s;
         }
         .nav-links a:hover {
-            color: var(--secondary);
+            color: #38bdf8;
         }
-        /* Hero Section */
+        /* Hero Section with Burj Khalifa & Airplane Image */
         .hero {
-            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            background: linear-gradient(rgba(15, 23, 42, 0.70), rgba(15, 23, 42, 0.80)), 
+                        url('https://images.unsplash.com/photo-1546412414-8035e1786b9b?q=80&w=1920&auto=format&fit=crop') no-repeat center center/cover;
             color: white;
-            padding: 80px 20px;
+            padding: 120px 20px;
             text-align: center;
+            position: relative;
         }
         .hero h1 {
-            font-size: 2.8rem;
+            font-size: 3rem;
             margin-bottom: 10px;
             letter-spacing: 1px;
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
         }
         .hero p.subtitle {
             font-size: 1.3rem;
-            letter-spacing: 2px;
-            color: #e2e8f0;
-            margin-bottom: 25px;
+            letter-spacing: 3px;
+            color: #38bdf8;
+            margin-bottom: 30px;
             text-transform: uppercase;
+            font-weight: 600;
         }
         .badge-container {
             display: flex;
             justify-content: center;
             gap: 15px;
-            margin-bottom: 30px;
+            margin-bottom: 35px;
             flex-wrap: wrap;
         }
         .badge {
-            background: rgba(255, 255, 255, 0.2);
-            padding: 8px 18px;
-            border-radius: 20px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 10px 20px;
+            border-radius: 25px;
             font-weight: 500;
-            backdrop-filter: blur(5px);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
         }
         .btn-whatsapp {
             display: inline-flex;
@@ -107,12 +114,12 @@
             gap: 10px;
             background: var(--accent);
             color: white;
-            padding: 14px 30px;
+            padding: 15px 35px;
             border-radius: 30px;
             text-decoration: none;
             font-size: 1.1rem;
             font-weight: 700;
-            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.5);
             transition: transform 0.3s;
         }
         .btn-whatsapp:hover {
@@ -121,14 +128,14 @@
         /* Services Section */
         .services {
             max-width: 1200px;
-            margin: 60px auto;
+            margin: 70px auto;
             padding: 0 20px;
         }
         .section-title {
             text-align: center;
-            font-size: 2rem;
+            font-size: 2.2rem;
             color: var(--primary);
-            margin-bottom: 40px;
+            margin-bottom: 45px;
             position: relative;
         }
         .section-title::after {
@@ -147,15 +154,16 @@
         }
         .card {
             background: white;
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            padding: 35px 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
             text-align: center;
-            border-bottom: 4px solid var(--secondary);
-            transition: transform 0.3s;
+            border-top: 4px solid var(--secondary);
+            transition: transform 0.3s, box-shadow 0.3s;
         }
         .card:hover {
-            transform: translateY(-5px);
+            transform: translateY(-7px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
         }
         .card i {
             font-size: 3rem;
@@ -164,37 +172,45 @@
         }
         .card h3 {
             color: var(--primary);
-            margin-bottom: 10px;
+            margin-bottom: 12px;
+            font-size: 1.3rem;
+        }
+        .card p {
+            color: #64748b;
+            font-size: 0.95rem;
         }
         /* Contact Info Section */
         .contact-section {
             background: white;
-            padding: 60px 20px;
-            margin-top: 50px;
+            padding: 70px 20px;
+            margin-top: 60px;
+            border-top: 1px solid #e2e8f0;
         }
         .contact-container {
             max-width: 1200px;
             margin: 0 auto;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
         }
         .info-box {
             display: flex;
             align-items: flex-start;
             gap: 15px;
-            padding: 15px;
+            padding: 20px;
             background: var(--light);
-            border-radius: 10px;
+            border-radius: 12px;
+            border: 1px solid #f1f5f9;
         }
         .info-box i {
             font-size: 1.8rem;
             color: var(--secondary);
-            margin-top: 5px;
+            margin-top: 3px;
         }
         .info-box h4 {
             color: var(--primary);
             font-size: 1.1rem;
+            margin-bottom: 5px;
         }
         .info-box p, .info-box a {
             color: #475569;
@@ -215,7 +231,7 @@
             align-items: center;
             justify-content: center;
             font-size: 30px;
-            box-shadow: 2px 5px 15px rgba(0,0,0,0.3);
+            box-shadow: 2px 5px 20px rgba(0,0,0,0.3);
             z-index: 1000;
             transition: transform 0.3s;
         }
@@ -225,12 +241,14 @@
         /* Footer */
         footer {
             background: var(--primary);
-            color: white;
+            color: #94a3b8;
             text-align: center;
-            padding: 20px;
+            padding: 25px 20px;
+            font-size: 0.95rem;
         }
         @media (max-width: 768px) {
-            .hero h1 { font-size: 2rem; }
+            .hero { padding: 80px 20px; }
+            .hero h1 { font-size: 2.1rem; }
             .hero p.subtitle { font-size: 1rem; }
             .nav-links { display: none; }
         }
@@ -249,7 +267,7 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero Section with Burj Khalifa & Airplane Image -->
     <div class="hero">
         <h1>SAKLINE TYPING SERVICE</h1>
         <p class="subtitle">FAST • ACCURATE • RELIABLE</p>
@@ -274,7 +292,7 @@
                 <p>All types of official document typing, application form filling, and legal form processing in UAE.</p>
             </div>
             <div class="card">
-                <i class="fas fa-passport"></i>
+                <i class="fas fa-plane-departure"></i>
                 <h3>Visa Service</h3>
                 <p>Employment visa, family visa, tourist visa application processing & renewal assistance.</p>
             </div>

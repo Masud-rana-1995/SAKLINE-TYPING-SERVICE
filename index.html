@@ -69,48 +69,21 @@
         .nav-links a:hover {
             color: #38bdf8;
         }
-        /* Custom Burj Khalifa & Airplane Vector Hero Section */
+        /* Hero Section with Local Image Theme */
         .hero {
-            background: linear-gradient(180deg, #0284c7 0%, #0f172a 100%);
+            background: linear-gradient(rgba(15, 23, 42, 0.55), rgba(15, 23, 42, 0.7)), 
+                        url('hero-bg.jpg') no-repeat center center/cover;
             color: white;
-            padding: 120px 20px;
+            padding: 140px 20px;
             text-align: center;
             position: relative;
-            overflow: hidden;
-        }
-        /* Background Graphic Overlay */
-        .hero::before {
-            content: '';
-            position: absolute;
-            top: 0; left: 0; right: 0; bottom: 0;
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 400'%3E%3Cpath fill='%23ffffff' fill-opacity='0.05' d='M0,300 L150,280 L200,320 L350,250 L400,300 L550,180 L600,100 L610,20 L620,100 L650,220 L800,280 L950,200 L1100,290 L1200,250 L1200,400 L0,400 Z'/%3E%3C/svg%3E");
-            background-size: cover;
-            background-position: bottom;
-            opacity: 0.8;
-            z-index: 1;
-        }
-        .hero-content {
-            position: relative;
-            z-index: 2;
-        }
-        .airplane-icon {
-            font-size: 2.5rem;
-            color: #38bdf8;
-            margin-bottom: 15px;
-            display: inline-block;
-            transform: rotate(-15deg);
-            animation: float 3s ease-in-out infinite;
-        }
-        @keyframes float {
-            0%, 100% { transform: translateY(0) rotate(-15deg); }
-            50% { transform: translateY(-10px) rotate(-10deg); }
         }
         .hero h1 {
-            font-size: 3rem;
+            font-size: 3.2rem;
             margin-bottom: 10px;
             letter-spacing: 1px;
             font-weight: 700;
-            text-shadow: 0 4px 10px rgba(0,0,0,0.4);
+            text-shadow: 0 4px 12px rgba(0,0,0,0.8);
         }
         .hero p.subtitle {
             font-size: 1.3rem;
@@ -119,6 +92,7 @@
             margin-bottom: 30px;
             text-transform: uppercase;
             font-weight: 600;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.8);
         }
         .badge-container {
             display: flex;
@@ -128,12 +102,12 @@
             flex-wrap: wrap;
         }
         .badge {
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(15, 23, 42, 0.65);
             padding: 10px 20px;
             border-radius: 25px;
             font-weight: 500;
             backdrop-filter: blur(8px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
         }
         .btn-whatsapp {
             display: inline-flex;
@@ -296,20 +270,17 @@
 
     <!-- Hero Section -->
     <div class="hero">
-        <div class="hero-content">
-            <div class="airplane-icon"><i class="fas fa-plane-departure"></i></div>
-            <h1>SAKLINE TYPING SERVICE</h1>
-            <p class="subtitle">FAST • ACCURATE • RELIABLE</p>
-            <div class="badge-container">
-                <span class="badge"><i class="fas fa-check-circle"></i> Typing Service</span>
-                <span class="badge"><i class="fas fa-passport"></i> Visa Service</span>
-                <span class="badge"><i class="fas fa-id-card"></i> Emirates ID</span>
-                <span class="badge"><i class="fas fa-stamp"></i> Attestation</span>
-            </div>
-            <a href="https://wa.me/971569392529" target="_blank" class="btn-whatsapp">
-                <i class="fab fa-whatsapp"></i> Chat on WhatsApp
-            </a>
+        <h1>SAKLINE TYPING SERVICE</h1>
+        <p class="subtitle">FAST • ACCURATE • RELIABLE</p>
+        <div class="badge-container">
+            <span class="badge"><i class="fas fa-check-circle"></i> Typing Service</span>
+            <span class="badge"><i class="fas fa-plane"></i> Visa Service</span>
+            <span class="badge"><i class="fas fa-check-circle"></i> Emirates ID</span>
+            <span class="badge"><i class="fas fa-check-circle"></i> Attestation</span>
         </div>
+        <a href="https://wa.me/971569392529" target="_blank" class="btn-whatsapp">
+            <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </a>
     </div>
 
     <!-- Services Section -->

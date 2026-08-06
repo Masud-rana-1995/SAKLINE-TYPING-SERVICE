@@ -164,59 +164,37 @@
         }
 
         /* Services Section */
-        .services {
-            max-width: 1200px;
-            margin: 70px auto;
-            padding: 0 20px;
-        }
-        .section-title {
-            text-align: center;
-            font-size: 2.2rem;
-            color: var(--primary);
-            margin-bottom: 45px;
-            position: relative;
-        }
-        .section-title::after {
-            content: '';
-            width: 60px;
-            height: 4px;
-            background: var(--secondary);
-            display: block;
-            margin: 10px auto 0 auto;
-            border-radius: 2px;
-        }
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 25px;
-        }
-        .card {
-            background: white;
-            padding: 35px 25px;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
-            text-align: center;
-            border-top: 4px solid var(--secondary);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-        .card:hover {
-            transform: translateY(-7px);
-            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
-        }
-        .card i {
-            font-size: 3rem;
-            color: var(--secondary);
-            margin-bottom: 20px;
-        }
-        .card h3 {
-            color: var(--primary);
-            margin-bottom: 12px;
-            font-size: 1.3rem;
-        }
-        .card p {
-            color: #64748b;
-            font-size: 0.95rem;
-        }
+        <!-- Services Section -->
+    <section class="services" id="services">
+        <h2 class="section-title">Our Key Services</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-keyboard"></i>
+                <h3>Typing Service</h3>
+                <p>All types of official document typing, application form filling, and legal form processing in UAE.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-passport"></i>
+                <h3>Visa Service</h3>
+                <p>Employment visa, family visa, tourist visa application processing & renewal assistance.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-plane"></i>
+                <h3>Air Ticket</h3>
+                <p>Best rates for domestic & international flight booking, ticket modifications, and date change assistance.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-id-card"></i>
+                <h3>Emirates ID</h3>
+                <p>New Emirates ID application, renewal typing, biometric setup support & modification.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-stamp"></i>
+                <h3>Attestation</h3>
+                <p>Degree certificate, birth/marriage certificate attestation services for UAE official use.</p>
+            </div>
+        </div>
+    </section>
 
         /* Contact Info Section */
         .contact-section {

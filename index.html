@@ -5,10 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SAKLINE TYPING SERVICE | Al Nuaimiya, Ajman, UAE</title>
     
+    <!-- HD Service Favicon for Browser Tab -->
     <link rel="icon" type="image/png" href="favicon.png">
     
+    <!-- FontAwesome & Google Fonts -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- QRCode.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
     
     <style>
         :root {
@@ -195,7 +200,7 @@
             font-size: 0.95rem;
         }
 
-        /* 🎠 OFFERS SLIDER STYLES */
+        /* OFFERS SLIDER STYLES */
         .offers-section {
             background: #e0f2fe;
             padding: 60px 20px;
@@ -228,7 +233,6 @@
             border-radius: 16px;
         }
         
-        /* Navigation Buttons */
         .prev-btn, .next-btn {
             position: absolute;
             top: 50%;
@@ -249,7 +253,6 @@
         .prev-btn { left: 15px; }
         .next-btn { right: 15px; }
 
-        /* Slider Dots */
         .dots-container {
             text-align: center;
             margin-top: 15px;
@@ -280,7 +283,7 @@
             max-width: 1200px;
             margin: 0 auto;
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
             gap: 25px;
         }
         .info-box {
@@ -308,6 +311,29 @@
             font-size: 0.95rem;
         }
 
+        /* Website QR Code Container */
+        .qrcode-wrapper {
+            text-align: center;
+            margin-top: 40px;
+        }
+        .qrcode-box {
+            display: inline-block;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 16px;
+            border: 2px solid var(--secondary);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+        .qrcode-box p {
+            margin-top: 10px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+        #qrcode img {
+            margin: 0 auto;
+        }
+
         /* Floating WhatsApp Button */
         .float-wa {
             position: fixed;
@@ -331,7 +357,7 @@
             transform: scale(1.1);
         }
 
-        /* Footer & Developer Badge */
+        /* Footer */
         footer {
             background: var(--primary);
             color: #94a3b8;
@@ -367,6 +393,12 @@
             font-weight: 700;
             letter-spacing: 1.5px;
         }
+        .developer-badge:hover {
+            transform: translateY(-2px);
+            border-color: #38bdf8;
+            box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
+            background: rgba(255, 255, 255, 0.08);
+        }
 
         @media (max-width: 768px) {
             .hero { padding: 90px 20px; }
@@ -378,6 +410,7 @@
 </head>
 <body>
 
+    <!-- Header -->
     <header>
         <div class="nav-container">
             <a href="#" class="logo-text">
@@ -392,6 +425,7 @@
         </div>
     </header>
 
+    <!-- Hero Section -->
     <div class="hero">
         <h1>SAKLINE TYPING SERVICE</h1>
         <p class="subtitle">FAST • ACCURATE • RELIABLE</p>
@@ -407,6 +441,7 @@
         </a>
     </div>
 
+    <!-- Services Section -->
     <section class="services" id="services">
         <h2 class="section-title">Our Key Services</h2>
         <div class="grid">
@@ -443,6 +478,7 @@
         </div>
     </section>
 
+    <!-- SLIDING OFFERS SECTION -->
     <section class="offers-section" id="offers">
         <h2 class="section-title">🔥 Featured Offers & Services</h2>
         
@@ -482,4 +518,120 @@
         <div class="dots-container" id="dots-container"></div>
     </section>
 
-    <section class
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <h2 class="section-title">Contact Information</h2>
+        <div class="contact-container">
+            <div class="info-box">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h4>Location Address</h4>
+                    <p>Road No. 521, Al Nuaimiya 2, Ajman, UAE</p>
+                </div>
+            </div>
+            <div class="info-box">
+                <i class="fas fa-phone-alt"></i>
+                <div>
+                    <h4>Phone Contact</h4>
+                    <p><strong>Manager:</strong> <a href="tel:+971569392529">+971 56 939 2529</a></p>
+                    <p><strong>Owner:</strong> <a href="tel:+971563087335">+971 56 308 7335</a></p>
+                </div>
+            </div>
+            <div class="info-box">
+                <i class="fab fa-whatsapp"></i>
+                <div>
+                    <h4>WhatsApp Support</h4>
+                    <p><a href="https://wa.me/971569392529" target="_blank">+971 56 939 2529</a></p>
+                </div>
+            </div>
+            <div class="info-box">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h4>Email Address</h4>
+                    <p><a href="mailto:muhammadmasud73533@gmail.com">muhammadmasud73533@gmail.com</a></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- WEBSITE QR CODE SECTION -->
+        <div class="qrcode-wrapper">
+            <div class="qrcode-box">
+                <div id="qrcode"></div>
+                <p><i class="fas fa-qrcode"></i> Scan to Visit Website</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Icon -->
+    <a href="https://wa.me/971569392529" class="float-wa" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 SAKLINE TYPING SERVICE - Al Nuaimiya 2, Ajman, UAE</p>
+        <div>
+            <div class="developer-badge">
+                <i class="fas fa-code"></i> Developed by <span class="mmr-text">MMR</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        // Automatic Website URL Detection for QR Code
+        const currentWebsiteUrl = window.location.href;
+
+        new QRCode(document.getElementById("qrcode"), {
+            text: currentWebsiteUrl,
+            width: 140,
+            height: 140,
+            colorDark: "#0f172a",
+            colorLight: "#ffffff",
+            correctLevel: QRCode.CorrectLevel.H
+        });
+
+        // Slider JS
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const slidesContainer = document.getElementById('slides');
+        const dotsContainer = document.getElementById('dots-container');
+
+        slides.forEach((_, index) => {
+            const dot = document.createElement('span');
+            dot.classList.add('dot');
+            if (index === 0) dot.classList.add('active');
+            dot.addEventListener('click', () => goToSlide(index));
+            dotsContainer.appendChild(dot);
+        });
+
+        const dots = document.querySelectorAll('.dot');
+
+        function updateSlidePosition() {
+            slidesContainer.style.transform = `translateX(-${currentSlide * 100}%)`;
+            dots.forEach((dot, index) => {
+                dot.classList.toggle('active', index === currentSlide);
+            });
+        }
+
+        function moveSlide(direction) {
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            updateSlidePosition();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateSlidePosition();
+        }
+
+        let slideInterval = setInterval(() => moveSlide(1), 3000);
+
+        const sliderContainer = document.querySelector('.slider-container');
+        sliderContainer.addEventListener('mouseenter', () => clearInterval(slideInterval));
+        sliderContainer.addEventListener('mouseleave', () => {
+            slideInterval = setInterval(() => moveSlide(1), 3000);
+        });
+    </script>
+
+</body>
+</html> 

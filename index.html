@@ -171,6 +171,14 @@
             justify-content: center;
             gap: 25px;
         }
+
+        /* Card Link Wrapper Styles */
+        .card-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            flex: 0 1 320px;
+        }
         .card {
             background: white;
             padding: 35px 25px;
@@ -178,8 +186,9 @@
             box-shadow: 0 10px 25px rgba(0,0,0,0.05);
             text-align: center;
             border-top: 4px solid var(--secondary);
-            flex: 0 1 320px;
+            height: 100%;
             transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
         }
         .card:hover {
             transform: translateY(-7px);
@@ -441,40 +450,65 @@
         </a>
     </div>
 
-    <!-- Services Section -->
+    <!-- Services Section (All Cards Linked to WhatsApp) -->
     <section class="services" id="services">
         <h2 class="section-title">Our Key Services</h2>
         <div class="grid">
-            <div class="card">
-                <i class="fas fa-keyboard"></i>
-                <h3>Typing Service</h3>
-                <p>All types of official document typing, application form filling, and legal form processing in UAE.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-passport"></i>
-                <h3>Visa Service</h3>
-                <p>Employment visa, family visa, tourist visa application processing & renewal assistance.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-plane"></i>
-                <h3>Air Ticket</h3>
-                <p>Best rates for domestic & international flight booking, ticket modifications, and date change assistance.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-id-card"></i>
-                <h3>Emirates ID</h3>
-                <p>New Emirates ID application, renewal typing, biometric setup support & modification.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-stamp"></i>
-                <h3>Attestation</h3>
-                <p>Degree certificate, birth/marriage certificate attestation services for UAE official use.</p>
-            </div>
-            <div class="card">
-                <i class="fas fa-passport"></i>
-                <h3>Passport Renewal</h3>
-                <p>Fast & reliable Bangladesh & Pakistan Passport renewal processing assistance in UAE.</p>
-            </div>
+            
+            <!-- Typing Service -->
+            <a href="https://wa.me/971569392529?text=Hello,%20I%20need%20Typing%20Service" target="_blank" class="card-link">
+                <div class="card">
+                    <i class="fas fa-keyboard"></i>
+                    <h3>Typing Service</h3>
+                    <p>All types of official document typing, application form filling, and legal form processing in UAE.</p>
+                </div>
+            </a>
+
+            <!-- Visa Service -->
+            <a href="https://wa.me/971569392529?text=Hello,%20I%20need%20Visa%20Service" target="_blank" class="card-link">
+                <div class="card">
+                    <i class="fas fa-passport"></i>
+                    <h3>Visa Service</h3>
+                    <p>Employment visa, family visa, tourist visa application processing & renewal assistance.</p>
+                </div>
+            </a>
+
+            <!-- Air Ticket -->
+            <a href="https://wa.me/971569392529?text=Hello,%20I%20want%20to%20book%20an%20Air%20Ticket" target="_blank" class="card-link">
+                <div class="card">
+                    <i class="fas fa-plane"></i>
+                    <h3>Air Ticket</h3>
+                    <p>Best rates for domestic & international flight booking, ticket modifications, and date change assistance.</p>
+                </div>
+            </a>
+
+            <!-- Emirates ID -->
+            <a href="https://wa.me/971569392529?text=Hello,%20I%20need%20Emirates%20ID%20Service" target="_blank" class="card-link">
+                <div class="card">
+                    <i class="fas fa-id-card"></i>
+                    <h3>Emirates ID</h3>
+                    <p>New Emirates ID application, renewal typing, biometric setup support & modification.</p>
+                </div>
+            </a>
+
+            <!-- Attestation -->
+            <a href="https://wa.me/971569392529?text=Hello,%20I%20need%20Certificate%20Attestation%20Service" target="_blank" class="card-link">
+                <div class="card">
+                    <i class="fas fa-stamp"></i>
+                    <h3>Attestation</h3>
+                    <p>Degree certificate, birth/marriage certificate attestation services for UAE official use.</p>
+                </div>
+            </a>
+
+            <!-- Passport Renewal -->
+            <a href="https://wa.me/971569392529?text=Hello,%20I%20need%20Passport%20Renewal%20Service" target="_blank" class="card-link">
+                <div class="card">
+                    <i class="fas fa-passport"></i>
+                    <h3>Passport Renewal</h3>
+                    <p>Fast & reliable Bangladesh & Pakistan Passport renewal processing assistance in UAE.</p>
+                </div>
+            </a>
+
         </div>
     </section>
 
@@ -634,4 +668,4 @@
     </script>
 
 </body>
-</html> 
+</html>
